@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Q点润滑剂 · 水润不打扰</title>
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#ffffff; --ink:#16202a; --muted:#617083;
+      --brand:#38bdf8; --brand-dark:#0284c7; --mint:#7dd3fc;
+      --soft:#e0f2fe; --line:#d8e8f3; --shadow:0 24px 70px rgba(2,132,199,.14);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(circle at 12% 5%,#dff7ff 0,transparent 30%),var(--bg);color:var(--ink);line-height:1.65}
+    a{text-decoration:none;color:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(247,251,255,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(216,232,243,.8)}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.logo{display:flex;gap:10px;align-items:center;font-weight:900;letter-spacing:.02em}.logo-mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#a7f3d0);display:grid;place-items:center;color:white;box-shadow:0 10px 24px rgba(56,189,248,.35)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:var(--brand-dark)}
+    .hero{padding:86px 0 70px}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--soft);color:var(--brand-dark);font-weight:700;font-size:13px}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brand)}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:22px 0 18px;letter-spacing:-.05em}.accent{color:var(--brand-dark)}.lead{font-size:18px;color:var(--muted);max-width:560px}.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{border:1px solid var(--line);border-radius:999px;padding:14px 24px;font-weight:800;background:white;box-shadow:0 8px 20px rgba(22,32,42,.05)}.btn.primary{background:var(--brand-dark);color:white;border-color:var(--brand-dark);box-shadow:0 16px 34px rgba(2,132,199,.28)}
+    .product-card{position:relative;min-height:520px;border-radius:34px;background:linear-gradient(160deg,#fff 0%,#e0f7ff 100%);box-shadow:var(--shadow);overflow:hidden;border:1px solid #fff}.bubble{position:absolute;border-radius:50%;background:rgba(255,255,255,.72);filter:blur(.2px)}.b1{width:150px;height:150px;right:34px;top:48px}.b2{width:78px;height:78px;left:48px;top:88px}.b3{width:220px;height:220px;left:34px;bottom:-60px}.bottle{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-8deg);width:185px;height:390px;border-radius:52px 52px 34px 34px;background:linear-gradient(90deg,#fafdff,#bdefff 48%,#ffffff);box-shadow:inset -18px 0 32px rgba(2,132,199,.16),0 28px 60px rgba(2,132,199,.24)}.cap{position:absolute;left:50%;top:24px;transform:translateX(-50%);width:96px;height:44px;border-radius:18px 18px 8px 8px;background:#0ea5e9}.label{position:absolute;left:25px;right:25px;top:145px;padding:30px 12px;border-radius:28px;background:rgba(255,255,255,.76);text-align:center}.label b{display:block;font-size:54px;line-height:1;color:var(--brand-dark)}.label span{font-weight:800;color:var(--muted)}.drop{position:absolute;right:92px;bottom:72px;width:54px;height:72px;background:linear-gradient(#bae6fd,#38bdf8);border-radius:50% 50% 55% 45%;transform:rotate(16deg)}
+    section{padding:74px 0}.section-title{font-size:36px;line-height:1.2;margin:0 0 12px;letter-spacing:-.03em}.section-sub{color:var(--muted);margin:0 0 34px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 40px rgba(22,32,42,.05)}.icon{width:46px;height:46px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:23px;margin-bottom:16px}.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:15px}
+    .scene{background:#0f172a;color:white;border-radius:34px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}.scene p{color:#cbd5e1}.script{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:22px}.line{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12)}.line:last-child{border-bottom:0}.time{font-family:ui-monospace,monospace;color:#7dd3fc;font-size:12px;margin-right:8px}
+    .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{background:white;border:1px solid var(--line);border-radius:22px;padding:24px}.step:before{counter-increment:s;content:"0" counter(s);display:inline-block;color:var(--brand-dark);font-weight:900;margin-bottom:12px}.footer{padding:46px 0 56px;text-align:center;color:var(--muted);border-top:1px solid var(--line)}
+    @media(max-width:860px){.hero-grid,.scene{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}.links{display:none}.product-card{min-height:430px}}@media(max-width:560px){.grid,.steps{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}.hero{padding-top:58px}.scene{padding:26px}.bottle{scale:.82}}
+  </style>
+</head>
+<body>
+  <nav class="nav"><div class="wrap"><a class="logo" href="#top"><span class="logo-mark">Q</span>Q点润滑剂</a><div class="links"><a href="#features">产品特点</a><a href="#script">短视频脚本</a><a href="#use">使用场景</a></div></div></nav>
+  <main id="top">
+    <header class="hero wrap">
+      <div class="hero-grid">
+        <div><span class="eyebrow">水润感 · 温和 · 不粘腻</span><h1>真正高级的润滑，<br>是<span class="accent">舒服到刚刚好</span>。</h1><p class="lead">Q点润滑剂用清爽水润质地，减少摩擦感和黏腻负担。适合产品展示、手部延展、居家氛围类短视频自然种草。</p><div class="cta"><a class="btn primary" href="#features">了解卖点</a><a class="btn" href="#script">查看 15 秒文案</a></div></div>
+        <div class="product-card" aria-label="Q点润滑剂产品展示"><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><div class="bottle"><div class="cap"></div><div class="label"><b>Q点</b><span>WATER LUBE</span></div></div><span class="drop"></span></div>
+      </div>
+    </header>
+    <section id="features" class="wrap"><h2 class="section-title">不是把存在感做强，而是把体验做顺。</h2><p class="section-sub">围绕“王”账号无真人、纯产品展示的内容形式，页面突出可视化、好拍、能转化的核心信息。</p><div class="grid"><article class="card"><div class="icon">💧</div><h3>水润延展</h3><p>轻轻推开就有连续水润感，适合用手部近景拍出“顺滑延展”的即时反馈。</p></article><article class="card"><div class="icon">🌿</div><h3>温和清爽</h3><p>表达重点放在温和、不刺激的安心感，避免说明书式堆砌参数。</p></article><article class="card"><div class="icon">✨</div><h3>不粘腻</h3><p>用“用完不想立刻洗手”的生活化语言，强化高频使用场景里的舒适记忆。</p></article></div></section>
+    <section id="script" class="wrap"><div class="scene"><div><h2 class="section-title">15 秒短视频脚本</h2><p>开头先抛出观点，镜头再落到产品质地，最后自然带出 Q点，不生硬喊卖点。</p></div><div class="script"><div class="line"><span class="time">0-3s</span>润滑剂不是越有存在感，效果就越好。</div><div class="line"><span class="time">3-8s</span>真正舒服的，是推开那一下够水润，后面又不黏。</div><div class="line"><span class="time">8-12s</span>像 Q点这种清爽水润质地，延展感会更自然。</div><div class="line"><span class="time">12-15s</span>少一点负担，多一点刚刚好的舒服。</div></div></div></section>
+    <section id="use" class="wrap"><h2 class="section-title">页面可直接配合投放素材使用</h2><p class="section-sub">适合落地页、达人 Brief、产品详情首屏和短视频脚本展示。</p><div class="steps"><div class="step"><b>首屏抓住情绪</b><p>用“刚刚好”的体验感替代夸张承诺。</p></div><div class="step"><b>中段展示质地</b><p>用液滴、延展、光泽表现水润。</p></div><div class="step"><b>卖点只保留 3 个</b><p>水润、温和、不粘腻，降低理解成本。</p></div><div class="step"><b>结尾自然转化</b><p>品牌露出融入体验总结，不突兀。</p></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap">© 2026 Q点润滑剂 · 为短视频内容创作打造的产品落地页</div></footer>
+</body>
+</html>
